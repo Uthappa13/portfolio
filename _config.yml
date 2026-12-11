@@ -1,8 +1,8 @@
 ### Site Settings ###
 title               : Uthappa Madettira
 description         : >-
-                      I am passionate about developing intelligent, data-driven automation solutions for manufacturing.
-                      Take a look at my portfolio to explore my projects, technical skills, and contributions to smart automation.
+                      I develop and integrate software solutions that streamline manufacturing operations, with a growing focus on bringing AI into practical, data-driven workflows.
+                      Explore my portfolio to see the projects, technical skills, and contributions behind this work.
 baseurl             : "/portfolio"            # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
 repository          : Uthappa13   # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
 remote_theme        : yousinix/portfolYOU
