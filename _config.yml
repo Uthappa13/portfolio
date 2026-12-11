@@ -1,7 +1,7 @@
 ### Site Settings ###
 title               : Uthappa Madettira
 description         : >-
-                      I develop and integrate software solutions that streamline manufacturing operations, with a growing focus on bringing AI into practical, data-driven workflows.
+                      I design and integrate software solutions that streamline manufacturing operations, with a growing focus on bringing AI into practical, data-driven workflows.
                       Explore my portfolio to see the projects, technical skills, and contributions behind this work.
 baseurl             : "/portfolio"            # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
 repository          : Uthappa13   # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
